@@ -1,0 +1,24 @@
+# Stellar $10M Drain Analysis (YieldBlox / Blend V2)
+
+## Purpose
+This repository documents a reported ~$10.86M exploit on Stellar involving oracle manipulation of an illiquid collateral pair (USTRY/XLM), and provides practical defenses for protocol teams.
+
+## Scope
+- Incident explanation (what happened)
+- Root-cause analysis (what went wrong)
+- Prevention framework (what teams should implement)
+- Communication assets (X article/thread draft)
+
+## Important Note
+This write-up is based on publicly available evidence and third-party PoC material. Treat it as technical analysis, not legal attribution.
+
+## Files
+- `incident-report.md` — full postmortem-style report
+- `what-went-wrong.md` — control failures and design mistakes
+- `prevention-playbook.md` — concrete controls, runbooks, and checklists
+- `x-article.md` — long-form X article draft
+- `x-thread.md` — concise thread version
+
+## References
+- https://github.com/DK27ss/YieldBlox-10M-PoC
+- Public chain explorers and transaction metadata used in referenced PoC
