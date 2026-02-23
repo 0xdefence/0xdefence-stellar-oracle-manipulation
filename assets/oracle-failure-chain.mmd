@@ -1,0 +1,17 @@
+flowchart LR
+  A[SDEX market prints\n(USTRY on Stellar DEX)] --> B[Reflector oracle\n(ingests SDEX activity)]
+  B --> C[Oracle Adapter\n(exposes lastprice)]
+  C --> D[Blend V2 pool\nhealth factor / collateral valuation]
+
+  subgraph Attack
+    X[Attacker trades on thin book\n-> moves spot price ~100x]
+  end
+
+  X -. manipulates .-> A
+
+  D --> Y[Borrow assets\n(XLM + USDC)]
+
+  note1[Root issue: illiquid venue + spot/last price\nFix: robust aggregation + quality gates + caps]:::note
+  C --- note1
+
+  classDef note fill:#111,color:#ddd,stroke:#666,stroke-width:1px;
